@@ -13,6 +13,9 @@ If an existing service discovery namespace exists in the network named `.service
 
 ## Outputs
 
+- `container_insights_enabled: bool`
+    - Whether CloudWatch Container Insights is enabled on the cluster (read from the cluster setting). Apps use it to pick the CloudWatch metrics namespace to chart from.
+
 - `cluster_name: string`
     - Name of Fargate cluster
 
